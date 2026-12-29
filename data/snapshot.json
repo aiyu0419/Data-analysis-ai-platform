@@ -1,0 +1,891 @@
+{
+  "observed_at": "2026-12-29T23:18:21.585150+00:00",
+  "heads": [
+    {
+      "stream": "stable",
+      "architecture": "aarch64",
+      "version": "45.20261201.3.2",
+      "modified_at": "2026-12-18T18:07:04Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/stable.json"
+    },
+    {
+      "stream": "stable",
+      "architecture": "ppc64le",
+      "version": "45.20261201.3.2",
+      "modified_at": "2026-12-18T18:07:04Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/stable.json"
+    },
+    {
+      "stream": "stable",
+      "architecture": "s390x",
+      "version": "45.20261201.3.2",
+      "modified_at": "2026-12-18T18:07:04Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/stable.json"
+    },
+    {
+      "stream": "stable",
+      "architecture": "x86_64",
+      "version": "45.20261201.3.2",
+      "modified_at": "2026-12-18T18:07:04Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/stable.json"
+    },
+    {
+      "stream": "testing",
+      "architecture": "aarch64",
+      "version": "45.20261216.2.1",
+      "modified_at": "2026-12-18T18:07:05Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/testing.json"
+    },
+    {
+      "stream": "testing",
+      "architecture": "ppc64le",
+      "version": "45.20261216.2.1",
+      "modified_at": "2026-12-18T18:07:05Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/testing.json"
+    },
+    {
+      "stream": "testing",
+      "architecture": "s390x",
+      "version": "45.20261216.2.1",
+      "modified_at": "2026-12-18T18:07:05Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/testing.json"
+    },
+    {
+      "stream": "testing",
+      "architecture": "x86_64",
+      "version": "45.20261216.2.1",
+      "modified_at": "2026-12-18T18:07:05Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/testing.json"
+    },
+    {
+      "stream": "next",
+      "architecture": "aarch64",
+      "version": "45.20261216.1.1",
+      "modified_at": "2026-12-18T18:07:06Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/next.json"
+    },
+    {
+      "stream": "next",
+      "architecture": "ppc64le",
+      "version": "45.20261216.1.1",
+      "modified_at": "2026-12-18T18:07:06Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/next.json"
+    },
+    {
+      "stream": "next",
+      "architecture": "s390x",
+      "version": "45.20261216.1.1",
+      "modified_at": "2026-12-18T18:07:06Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/next.json"
+    },
+    {
+      "stream": "next",
+      "architecture": "x86_64",
+      "version": "45.20261216.1.1",
+      "modified_at": "2026-12-18T18:07:06Z",
+      "url": "https://builds.coreos.fedoraproject.org/streams/next.json"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "f9ff2f5e74eb4ffdc8f77a2a5edb6619cb44f43b",
+      "subject": "Roll out next 45.20261216.1.1",
+      "committed_at": "2026-12-18T18:24:11Z",
+      "stream": "next",
+      "version": "45.20261216.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/f9ff2f5e74eb4ffdc8f77a2a5edb6619cb44f43b"
+    },
+    {
+      "sha": "7bdbe99d0fb4193150e54ff3aee2331764108536",
+      "subject": "Roll out testing 45.20261216.2.1",
+      "committed_at": "2026-12-18T18:24:11Z",
+      "stream": "testing",
+      "version": "45.20261216.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/7bdbe99d0fb4193150e54ff3aee2331764108536"
+    },
+    {
+      "sha": "16f1191fd5316eb09f913f59133179e5ea35f7a4",
+      "subject": "Roll out stable 45.20261201.3.2",
+      "committed_at": "2026-12-18T18:24:11Z",
+      "stream": "stable",
+      "version": "45.20261201.3.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/16f1191fd5316eb09f913f59133179e5ea35f7a4"
+    },
+    {
+      "sha": "d6b7988f426ca5c00940f0103d654679d0c7082f",
+      "subject": "Roll out next 45.20261201.1.1",
+      "committed_at": "2026-12-03T16:55:05Z",
+      "stream": "next",
+      "version": "45.20261201.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/d6b7988f426ca5c00940f0103d654679d0c7082f"
+    },
+    {
+      "sha": "135bcf350a0ca2b0d3d0acac9fd2d8360d70c29b",
+      "subject": "Roll out testing 45.20261201.2.1",
+      "committed_at": "2026-12-03T16:55:05Z",
+      "stream": "testing",
+      "version": "45.20261201.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/135bcf350a0ca2b0d3d0acac9fd2d8360d70c29b"
+    },
+    {
+      "sha": "441b683e08490be11c036a6765b9cd1159b41847",
+      "subject": "Roll out stable 45.20261118.3.1",
+      "committed_at": "2026-12-03T16:55:05Z",
+      "stream": "stable",
+      "version": "45.20261118.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/441b683e08490be11c036a6765b9cd1159b41847"
+    },
+    {
+      "sha": "d048a3de5ef38e2ac964b71435de4a9cf884de60",
+      "subject": "Sync repo templates \u2699",
+      "committed_at": "2026-12-02T16:05:01Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/d048a3de5ef38e2ac964b71435de4a9cf884de60"
+    },
+    {
+      "sha": "44621e5cf60324c4e31be90bd739e797977ba6d7",
+      "subject": "create-release-issues: drop duplicated stream prefix in dry-run summary",
+      "committed_at": "2026-12-02T15:00:12Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/44621e5cf60324c4e31be90bd739e797977ba6d7"
+    },
+    {
+      "sha": "6f7db8fd27a6ab95853f9ca4d52b650cf5315769",
+      "subject": "stable: add release barrier for n-1 of first F45 release",
+      "committed_at": "2026-11-19T22:13:22Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/6f7db8fd27a6ab95853f9ca4d52b650cf5315769"
+    },
+    {
+      "sha": "032fdcae2295e6d2319bf6dff37e256349e85af0",
+      "subject": "Roll out next 45.20261118.1.1",
+      "committed_at": "2026-11-19T22:13:22Z",
+      "stream": "next",
+      "version": "45.20261118.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/032fdcae2295e6d2319bf6dff37e256349e85af0"
+    },
+    {
+      "sha": "2f999cece1e4cf6d79429a4553ee8cee2f05230f",
+      "subject": "Roll out testing 45.20261118.2.1",
+      "committed_at": "2026-11-19T22:13:22Z",
+      "stream": "testing",
+      "version": "45.20261118.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2f999cece1e4cf6d79429a4553ee8cee2f05230f"
+    },
+    {
+      "sha": "ff2ded8866980ba22988853ecb7abb713b12cb0a",
+      "subject": "Roll out stable 45.20261030.3.1",
+      "committed_at": "2026-11-19T22:13:22Z",
+      "stream": "stable",
+      "version": "45.20261030.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/ff2ded8866980ba22988853ecb7abb713b12cb0a"
+    },
+    {
+      "sha": "6813e71f31fac7c875716932d240b00142ceaf51",
+      "subject": "release-notes: F45 testing release and others",
+      "committed_at": "2026-11-06T20:10:05Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/6813e71f31fac7c875716932d240b00142ceaf51"
+    },
+    {
+      "sha": "0e72ed1cab64d92586701689716004c3274b6f68",
+      "subject": "release-notes: add notes for coreos/fedora-coreos-tracker#1623",
+      "committed_at": "2026-11-06T09:44:52Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/0e72ed1cab64d92586701689716004c3274b6f68"
+    },
+    {
+      "sha": "866b429264e0f61be4649a75cf84063803c2c6be",
+      "subject": "testing: add release barrier for n-1 of first F45 release",
+      "committed_at": "2026-11-03T17:34:40Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/866b429264e0f61be4649a75cf84063803c2c6be"
+    },
+    {
+      "sha": "3fac506420c68356c7537d8dfaeef5aae17ad42e",
+      "subject": "Roll out testing 45.20261030.2.1",
+      "committed_at": "2026-11-03T17:34:40Z",
+      "stream": "testing",
+      "version": "45.20261030.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/3fac506420c68356c7537d8dfaeef5aae17ad42e"
+    },
+    {
+      "sha": "48fe22397aff03481ebefed0f73693313dfd35a6",
+      "subject": "Roll out stable 44.20261023.3.1",
+      "committed_at": "2026-11-03T03:53:09Z",
+      "stream": "stable",
+      "version": "44.20261023.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/48fe22397aff03481ebefed0f73693313dfd35a6"
+    },
+    {
+      "sha": "3a92b8db8ff4f047ed685eef5b17669e7c52aa71",
+      "subject": "Roll out next 45.20261030.1.1",
+      "committed_at": "2026-10-31T14:22:24Z",
+      "stream": "next",
+      "version": "45.20261030.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/3a92b8db8ff4f047ed685eef5b17669e7c52aa71"
+    },
+    {
+      "sha": "e69fe1dcb46625723500d844d6aaa55d9056cc3b",
+      "subject": "Roll out next 45.20261023.1.1",
+      "committed_at": "2026-10-29T14:07:43Z",
+      "stream": "next",
+      "version": "45.20261023.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/e69fe1dcb46625723500d844d6aaa55d9056cc3b"
+    },
+    {
+      "sha": "f6c1f640de28b65c571422fc9756367f2e3680e0",
+      "subject": "Roll out testing 44.20261023.2.1",
+      "committed_at": "2026-10-29T14:07:43Z",
+      "stream": "testing",
+      "version": "44.20261023.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/f6c1f640de28b65c571422fc9756367f2e3680e0"
+    },
+    {
+      "sha": "5541f9e5bf3cc5a20d0f4b46a9e28c383e4658fa",
+      "subject": "Roll out stable 44.20261012.3.1",
+      "committed_at": "2026-10-29T14:07:43Z",
+      "stream": "stable",
+      "version": "44.20261012.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/5541f9e5bf3cc5a20d0f4b46a9e28c383e4658fa"
+    },
+    {
+      "sha": "a574339250fd759098967e9580a8e2815119d1f4",
+      "subject": "release-notes: add notes for 2026-10-22 releases",
+      "committed_at": "2026-10-22T21:01:30Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/a574339250fd759098967e9580a8e2815119d1f4"
+    },
+    {
+      "sha": "bf5b2b3b2b366d855fb9f5c83575a110a07f5063",
+      "subject": "Roll out next 45.20261019.1.2",
+      "committed_at": "2026-10-22T19:21:09Z",
+      "stream": "next",
+      "version": "45.20261019.1.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/bf5b2b3b2b366d855fb9f5c83575a110a07f5063"
+    },
+    {
+      "sha": "67187785b2478045bb920edc9a87aae5ccf3398c",
+      "subject": "Roll out testing 44.20261012.2.2",
+      "committed_at": "2026-10-22T19:21:09Z",
+      "stream": "testing",
+      "version": "44.20261012.2.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/67187785b2478045bb920edc9a87aae5ccf3398c"
+    },
+    {
+      "sha": "86a9bb0c49d9c03e143ba190bd94020c021eef3f",
+      "subject": "Roll out stable 44.20260928.3.2",
+      "committed_at": "2026-10-22T19:21:09Z",
+      "stream": "stable",
+      "version": "44.20260928.3.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/86a9bb0c49d9c03e143ba190bd94020c021eef3f"
+    },
+    {
+      "sha": "4262b11148d6a86823943216171a605b973d8a08",
+      "subject": "release-notes: add notes for 2026-10-21 `next` release",
+      "committed_at": "2026-10-21T19:10:48Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/4262b11148d6a86823943216171a605b973d8a08"
+    },
+    {
+      "sha": "6289f7f66d70878971809261d986beda69fe86f9",
+      "subject": "release-notes: process notes for 2026-10-15 releases",
+      "committed_at": "2026-10-20T20:41:20Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/6289f7f66d70878971809261d986beda69fe86f9"
+    },
+    {
+      "sha": "b7693989ee11c66707e2c94c0010b949d5af8ad3",
+      "subject": "release-notes: add ppc64le NETLINK_AUDIT fix to testing/next",
+      "committed_at": "2026-10-20T20:41:20Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/b7693989ee11c66707e2c94c0010b949d5af8ad3"
+    },
+    {
+      "sha": "f0ac52d672b6c373dc64bc91aa2aa09b334e5226",
+      "subject": "Roll out next 45.20261010.1.1",
+      "committed_at": "2026-10-15T18:53:15Z",
+      "stream": "next",
+      "version": "45.20261010.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/f0ac52d672b6c373dc64bc91aa2aa09b334e5226"
+    },
+    {
+      "sha": "2ff11f006fa41b19383416d9daffdd4ba02309da",
+      "subject": "Roll out testing 44.20261012.2.1",
+      "committed_at": "2026-10-15T18:53:15Z",
+      "stream": "testing",
+      "version": "44.20261012.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2ff11f006fa41b19383416d9daffdd4ba02309da"
+    },
+    {
+      "sha": "8a32ff328bf1623aec4ca3886bc3912064e497b4",
+      "subject": "Roll out stable 44.20260928.3.1",
+      "committed_at": "2026-10-15T18:53:15Z",
+      "stream": "stable",
+      "version": "44.20260928.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/8a32ff328bf1623aec4ca3886bc3912064e497b4"
+    },
+    {
+      "sha": "2c109e414b4d4bff6ba0200e9babce0c6c5d25b8",
+      "subject": "release-notes: process notes on 2026-10-08",
+      "committed_at": "2026-10-09T14:54:04Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2c109e414b4d4bff6ba0200e9babce0c6c5d25b8"
+    },
+    {
+      "sha": "3c9e6430b9952011f3e9e3336b39c5d8c7ed3b2f",
+      "subject": "Roll out next 45.20260928.1.2",
+      "committed_at": "2026-10-02T12:37:39Z",
+      "stream": "next",
+      "version": "45.20260928.1.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/3c9e6430b9952011f3e9e3336b39c5d8c7ed3b2f"
+    },
+    {
+      "sha": "a06130337c5e9be67613fac2c31ad26e6c3fbd4c",
+      "subject": "Roll out testing 44.20260928.2.2",
+      "committed_at": "2026-09-29T23:12:09Z",
+      "stream": "testing",
+      "version": "44.20260928.2.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/a06130337c5e9be67613fac2c31ad26e6c3fbd4c"
+    },
+    {
+      "sha": "a8b09e20dd172fbcc3ad327a2fd2f6bf7af3d94e",
+      "subject": "Roll out stable 44.20260913.3.2",
+      "committed_at": "2026-09-29T23:12:09Z",
+      "stream": "stable",
+      "version": "44.20260913.3.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/a8b09e20dd172fbcc3ad327a2fd2f6bf7af3d94e"
+    },
+    {
+      "sha": "908065be4514395f30b628da70c9e6c6ff75d7ad",
+      "subject": "next: add release barrier for n-1 of first F45 build",
+      "committed_at": "2026-09-17T17:20:50Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/908065be4514395f30b628da70c9e6c6ff75d7ad"
+    },
+    {
+      "sha": "ab2dcc9b697b54f014224ac69876254230b68227",
+      "subject": "Add manual workflow for release issues",
+      "committed_at": "2026-09-16T08:14:47Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/ab2dcc9b697b54f014224ac69876254230b68227"
+    },
+    {
+      "sha": "9c73d16a5a5ce3ffc49bdae478982dd5b616f14c",
+      "subject": "Roll out next 45.20260913.1.1",
+      "committed_at": "2026-09-15T13:27:01Z",
+      "stream": "next",
+      "version": "45.20260913.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/9c73d16a5a5ce3ffc49bdae478982dd5b616f14c"
+    },
+    {
+      "sha": "c8630c241102fb91e72a6905872adab2370cd9bc",
+      "subject": "Roll out testing 44.20260913.2.1",
+      "committed_at": "2026-09-15T13:27:01Z",
+      "stream": "testing",
+      "version": "44.20260913.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/c8630c241102fb91e72a6905872adab2370cd9bc"
+    },
+    {
+      "sha": "80d82bfbbd4268fcaca70bd26f6529df68c70742",
+      "subject": "Roll out stable 44.20260829.3.1",
+      "committed_at": "2026-09-15T13:27:01Z",
+      "stream": "stable",
+      "version": "44.20260829.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/80d82bfbbd4268fcaca70bd26f6529df68c70742"
+    },
+    {
+      "sha": "ea9b314486da004c2ec22fee8d22f59006c05f7b",
+      "subject": "Roll out next 44.20260830.1.3",
+      "committed_at": "2026-09-09T03:25:31Z",
+      "stream": "next",
+      "version": "44.20260830.1.3",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/ea9b314486da004c2ec22fee8d22f59006c05f7b"
+    },
+    {
+      "sha": "a2dbad300542eecf39dd1ebc4b89a3fd494a81d6",
+      "subject": "Roll out testing 44.20260829.2.3",
+      "committed_at": "2026-09-09T03:25:31Z",
+      "stream": "testing",
+      "version": "44.20260829.2.3",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/a2dbad300542eecf39dd1ebc4b89a3fd494a81d6"
+    },
+    {
+      "sha": "2167766ff8869091cdb2f4db047aeafa464e547d",
+      "subject": "revert most recent next/testing releases",
+      "committed_at": "2026-09-05T15:03:34Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2167766ff8869091cdb2f4db047aeafa464e547d"
+    },
+    {
+      "sha": "d2836497d66b0b572f3e924f7d0599aa4a4bc0cf",
+      "subject": "Roll out next 44.20260830.1.2",
+      "committed_at": "2026-09-04T20:55:34Z",
+      "stream": "next",
+      "version": "44.20260830.1.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/d2836497d66b0b572f3e924f7d0599aa4a4bc0cf"
+    },
+    {
+      "sha": "9996f004cd069c7c181c1714442bb3f75fafb153",
+      "subject": "Roll out testing 44.20260829.2.2",
+      "committed_at": "2026-09-04T20:55:34Z",
+      "stream": "testing",
+      "version": "44.20260829.2.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/9996f004cd069c7c181c1714442bb3f75fafb153"
+    },
+    {
+      "sha": "ff6573d1919181f9720c9037467362bbee050488",
+      "subject": "Roll out stable 44.20260817.3.2",
+      "committed_at": "2026-09-04T20:55:34Z",
+      "stream": "stable",
+      "version": "44.20260817.3.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/ff6573d1919181f9720c9037467362bbee050488"
+    },
+    {
+      "sha": "e4c3bbbc6c0393355b0a46c062806209d9702c24",
+      "subject": "release-notes: include note about fix for SSH access over socket-activated sshd",
+      "committed_at": "2026-08-31T16:30:30Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/e4c3bbbc6c0393355b0a46c062806209d9702c24"
+    },
+    {
+      "sha": "2fc7b7d07d882ba4df70f9af972de3bbfde1b34a",
+      "subject": "release-notes: updates for 2026-08-19 releases",
+      "committed_at": "2026-08-25T22:14:04Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2fc7b7d07d882ba4df70f9af972de3bbfde1b34a"
+    },
+    {
+      "sha": "2c9193b6381e2b7790e0a1c360ad0e447aa78472",
+      "subject": "Roll out next 44.20260817.1.1",
+      "committed_at": "2026-08-20T14:10:11Z",
+      "stream": "next",
+      "version": "44.20260817.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2c9193b6381e2b7790e0a1c360ad0e447aa78472"
+    },
+    {
+      "sha": "e1e2b227f19d75a7bad1ab3aa6156c33d4593aef",
+      "subject": "Roll out testing 44.20260817.2.1",
+      "committed_at": "2026-08-20T14:10:11Z",
+      "stream": "testing",
+      "version": "44.20260817.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/e1e2b227f19d75a7bad1ab3aa6156c33d4593aef"
+    },
+    {
+      "sha": "728afe8b07c3695226e48164b03499ff1ac351c4",
+      "subject": "Roll out stable 44.20260802.3.1",
+      "committed_at": "2026-08-20T14:10:11Z",
+      "stream": "stable",
+      "version": "44.20260802.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/728afe8b07c3695226e48164b03499ff1ac351c4"
+    },
+    {
+      "sha": "68b725b52bb5eceba245a8581c95a8cd54ed7f93",
+      "subject": "release-notes: process updates for 2026-08-14 releases",
+      "committed_at": "2026-08-14T15:29:32Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/68b725b52bb5eceba245a8581c95a8cd54ed7f93"
+    },
+    {
+      "sha": "0a749fc64ded0aaeadb3bd60598f461c424f8c0a",
+      "subject": "release-notes: process updates for 2026-08-05 releases",
+      "committed_at": "2026-08-14T15:29:32Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/0a749fc64ded0aaeadb3bd60598f461c424f8c0a"
+    },
+    {
+      "sha": "7cc04173d57603fe9b17729124e9d64d4d3dfd99",
+      "subject": "Roll out next 44.20260802.1.2",
+      "committed_at": "2026-08-14T14:47:41Z",
+      "stream": "next",
+      "version": "44.20260802.1.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/7cc04173d57603fe9b17729124e9d64d4d3dfd99"
+    },
+    {
+      "sha": "9863ef6826a7c356442016ad41e4975f1cf3bd12",
+      "subject": "Roll out testing 44.20260802.2.2",
+      "committed_at": "2026-08-14T14:47:41Z",
+      "stream": "testing",
+      "version": "44.20260802.2.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/9863ef6826a7c356442016ad41e4975f1cf3bd12"
+    },
+    {
+      "sha": "e914682fffa20695c07cf0960ee0d94b7b13de56",
+      "subject": "Roll out next 44.20260802.1.1",
+      "committed_at": "2026-08-05T15:03:53Z",
+      "stream": "next",
+      "version": "44.20260802.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/e914682fffa20695c07cf0960ee0d94b7b13de56"
+    },
+    {
+      "sha": "e147aaa40fd042afa97048c0fffb6161168a0280",
+      "subject": "Roll out testing 44.20260802.2.1",
+      "committed_at": "2026-08-05T15:03:53Z",
+      "stream": "testing",
+      "version": "44.20260802.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/e147aaa40fd042afa97048c0fffb6161168a0280"
+    },
+    {
+      "sha": "4f10072f4a0f28fd130933b12f2adb0da9a57d45",
+      "subject": "Roll out stable 44.20260720.3.1",
+      "committed_at": "2026-08-05T15:03:53Z",
+      "stream": "stable",
+      "version": "44.20260720.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/4f10072f4a0f28fd130933b12f2adb0da9a57d45"
+    },
+    {
+      "sha": "eba5250c024093fde28b504b24b4fb7931ed4840",
+      "subject": "release-notes: process updates for 2026-07-21 releases",
+      "committed_at": "2026-07-28T17:14:48Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/eba5250c024093fde28b504b24b4fb7931ed4840"
+    },
+    {
+      "sha": "23ca7362ede3ac3504868ff1e52b791ee4e0f6e3",
+      "subject": "Roll out next 44.20260720.1.1",
+      "committed_at": "2026-07-21T14:20:31Z",
+      "stream": "next",
+      "version": "44.20260720.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/23ca7362ede3ac3504868ff1e52b791ee4e0f6e3"
+    },
+    {
+      "sha": "ee0b20e56fc98499013ae70444cc3be6ad1d8441",
+      "subject": "Roll out testing 44.20260720.2.1",
+      "committed_at": "2026-07-21T14:20:31Z",
+      "stream": "testing",
+      "version": "44.20260720.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/ee0b20e56fc98499013ae70444cc3be6ad1d8441"
+    },
+    {
+      "sha": "6e6e80632f5227213acdda976473f5fc6b801743",
+      "subject": "Roll out stable 44.20260707.3.1",
+      "committed_at": "2026-07-21T14:20:31Z",
+      "stream": "stable",
+      "version": "44.20260707.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/6e6e80632f5227213acdda976473f5fc6b801743"
+    },
+    {
+      "sha": "286c88faaa169d2498be752b7ba2034baef79e50",
+      "subject": "release-notes: process notes on 2026-07-10",
+      "committed_at": "2026-07-10T18:43:13Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/286c88faaa169d2498be752b7ba2034baef79e50"
+    },
+    {
+      "sha": "c0e66394272bf4750d8001cbb5b82889a8b0b34b",
+      "subject": "Roll out next 44.20260707.1.1",
+      "committed_at": "2026-07-09T12:43:09Z",
+      "stream": "next",
+      "version": "44.20260707.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/c0e66394272bf4750d8001cbb5b82889a8b0b34b"
+    },
+    {
+      "sha": "486b8fc4c31c26c487fa9cc116b5a63ded588daf",
+      "subject": "Roll out testing 44.20260707.2.1",
+      "committed_at": "2026-07-09T12:43:09Z",
+      "stream": "testing",
+      "version": "44.20260707.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/486b8fc4c31c26c487fa9cc116b5a63ded588daf"
+    },
+    {
+      "sha": "e51d0833a2492d0e8f5c984024d6a5f787482193",
+      "subject": "Roll out stable 44.20260621.3.1",
+      "committed_at": "2026-07-09T12:43:09Z",
+      "stream": "stable",
+      "version": "44.20260621.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/e51d0833a2492d0e8f5c984024d6a5f787482193"
+    },
+    {
+      "sha": "10d3bf608c74ed6cd023660d34634fa0beeb1127",
+      "subject": "github/workflows/promote-config: Fix potential code injection",
+      "committed_at": "2026-07-03T15:37:25Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/10d3bf608c74ed6cd023660d34634fa0beeb1127"
+    },
+    {
+      "sha": "8c075f4f64fa60e20c789a322038643d5235356f",
+      "subject": "Roll out next 44.20260621.1.1",
+      "committed_at": "2026-06-24T08:58:49Z",
+      "stream": "next",
+      "version": "44.20260621.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/8c075f4f64fa60e20c789a322038643d5235356f"
+    },
+    {
+      "sha": "fd6bd413ac3b0f14523f106766cf7cce6b16444e",
+      "subject": "Roll out testing 44.20260621.2.1",
+      "committed_at": "2026-06-24T08:58:49Z",
+      "stream": "testing",
+      "version": "44.20260621.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/fd6bd413ac3b0f14523f106766cf7cce6b16444e"
+    },
+    {
+      "sha": "931d8dcd3cb48959e307ef8dc71edc7d169aa632",
+      "subject": "Roll out stable 44.20260607.3.1",
+      "committed_at": "2026-06-24T08:58:49Z",
+      "stream": "stable",
+      "version": "44.20260607.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/931d8dcd3cb48959e307ef8dc71edc7d169aa632"
+    },
+    {
+      "sha": "9527b19587cdf9dc031e647fa06ad1d5f56b9951",
+      "subject": "release-notes: process-updates 2026-06-16",
+      "committed_at": "2026-06-16T21:11:51Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/9527b19587cdf9dc031e647fa06ad1d5f56b9951"
+    },
+    {
+      "sha": "36c5552f522c0f08e2272ab1136f9ccd1b5a5854",
+      "subject": "release-notes: process updates 2026-05-19",
+      "committed_at": "2026-06-16T21:11:51Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/36c5552f522c0f08e2272ab1136f9ccd1b5a5854"
+    },
+    {
+      "sha": "57a98e2c92cc173ffc6af5f8ef57e0c834fe2e3b",
+      "subject": "Roll out next 44.20260607.1.1",
+      "committed_at": "2026-06-10T19:16:28Z",
+      "stream": "next",
+      "version": "44.20260607.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/57a98e2c92cc173ffc6af5f8ef57e0c834fe2e3b"
+    },
+    {
+      "sha": "3618bea015a712f870366d42a8be947c32455345",
+      "subject": "Roll out testing 44.20260607.2.1",
+      "committed_at": "2026-06-10T19:16:28Z",
+      "stream": "testing",
+      "version": "44.20260607.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/3618bea015a712f870366d42a8be947c32455345"
+    },
+    {
+      "sha": "8a0f8e107ebd8a0aea3064a35bbe8efca9b10756",
+      "subject": "Roll out stable 44.20260523.3.1",
+      "committed_at": "2026-06-10T19:16:28Z",
+      "stream": "stable",
+      "version": "44.20260523.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/8a0f8e107ebd8a0aea3064a35bbe8efca9b10756"
+    },
+    {
+      "sha": "218e42f36c84813c889af75cafff19bd282a9896",
+      "subject": "Roll out next 44.20260523.1.1",
+      "committed_at": "2026-05-28T12:33:15Z",
+      "stream": "next",
+      "version": "44.20260523.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/218e42f36c84813c889af75cafff19bd282a9896"
+    },
+    {
+      "sha": "fbe9b0faf92474f5e18c09bacf57bf990ff37413",
+      "subject": "Roll out testing 44.20260523.2.1",
+      "committed_at": "2026-05-28T12:33:15Z",
+      "stream": "testing",
+      "version": "44.20260523.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/fbe9b0faf92474f5e18c09bacf57bf990ff37413"
+    },
+    {
+      "sha": "3086863e3896194aeac97e1bf6ed9a44391bfc21",
+      "subject": "Roll out stable 44.20260510.3.1",
+      "committed_at": "2026-05-28T12:33:15Z",
+      "stream": "stable",
+      "version": "44.20260510.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/3086863e3896194aeac97e1bf6ed9a44391bfc21"
+    },
+    {
+      "sha": "fab31c21fd086a3f7449532467a7788f73930240",
+      "subject": "Roll out next 44.20260510.1.3",
+      "committed_at": "2026-05-19T19:53:00Z",
+      "stream": "next",
+      "version": "44.20260510.1.3",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/fab31c21fd086a3f7449532467a7788f73930240"
+    },
+    {
+      "sha": "aafead24362799b8c93e5aa0593e64ae5247d63c",
+      "subject": "Roll out testing 44.20260510.2.3",
+      "committed_at": "2026-05-19T19:53:00Z",
+      "stream": "testing",
+      "version": "44.20260510.2.3",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/aafead24362799b8c93e5aa0593e64ae5247d63c"
+    },
+    {
+      "sha": "27e19f847ce16ec6c55fe1648e0b8d52f1bb6ede",
+      "subject": "release-notes: process updates 2026-05-14",
+      "committed_at": "2026-05-14T19:07:10Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/27e19f847ce16ec6c55fe1648e0b8d52f1bb6ede"
+    },
+    {
+      "sha": "42b2f1904a70fccff721464a263f67de74c65599",
+      "subject": "stable: add release barrier for the last f43 on stable",
+      "committed_at": "2026-05-11T19:49:58Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/42b2f1904a70fccff721464a263f67de74c65599"
+    },
+    {
+      "sha": "edc2945072e5decf7b9a8bd3bcf7dca65e1b0ee2",
+      "subject": "Roll out next 44.20260510.1.1",
+      "committed_at": "2026-05-11T19:49:58Z",
+      "stream": "next",
+      "version": "44.20260510.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/edc2945072e5decf7b9a8bd3bcf7dca65e1b0ee2"
+    },
+    {
+      "sha": "b62f7ea28ed5525fe09894688ad6e19e72085e27",
+      "subject": "Roll out testing 44.20260510.2.1",
+      "committed_at": "2026-05-11T19:49:58Z",
+      "stream": "testing",
+      "version": "44.20260510.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/b62f7ea28ed5525fe09894688ad6e19e72085e27"
+    },
+    {
+      "sha": "17ef31d6cdd0da908f2d15bc5456dfb57f410dad",
+      "subject": "Roll out stable 44.20260419.3.1",
+      "committed_at": "2026-05-11T19:49:58Z",
+      "stream": "stable",
+      "version": "44.20260419.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/17ef31d6cdd0da908f2d15bc5456dfb57f410dad"
+    },
+    {
+      "sha": "41d9949e636ed97bc2b571dbd6f3dd87abbdd445",
+      "subject": "release-notes: process updates 2026-04-30",
+      "committed_at": "2026-05-01T03:38:45Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/41d9949e636ed97bc2b571dbd6f3dd87abbdd445"
+    },
+    {
+      "sha": "ac8da5250831f96153daf5fa58a21a2d6a756022",
+      "subject": "Roll out stable 43.20260413.3.2",
+      "committed_at": "2026-04-30T20:48:20Z",
+      "stream": "stable",
+      "version": "43.20260413.3.2",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/ac8da5250831f96153daf5fa58a21a2d6a756022"
+    },
+    {
+      "sha": "6d71dfe3bcb8ab82f615ac33d5a89e346b4ad8fa",
+      "subject": "release-notes: process updates 2026-04-15",
+      "committed_at": "2026-04-30T15:39:54Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/6d71dfe3bcb8ab82f615ac33d5a89e346b4ad8fa"
+    },
+    {
+      "sha": "aed920c4cf147ba1aa147c59b429e4254be2d5a6",
+      "subject": "testing: add release barrier for n-1 of first F44 release",
+      "committed_at": "2026-04-28T20:07:52Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/aed920c4cf147ba1aa147c59b429e4254be2d5a6"
+    },
+    {
+      "sha": "c456163325ec81f1d8d01256ef49db4abc44069f",
+      "subject": "Roll out next 44.20260426.1.1",
+      "committed_at": "2026-04-28T16:59:56Z",
+      "stream": "next",
+      "version": "44.20260426.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/c456163325ec81f1d8d01256ef49db4abc44069f"
+    },
+    {
+      "sha": "fc7c5b26803a433ea6eceef0fba161b6eae6dcc3",
+      "subject": "Roll out testing 44.20260419.2.1",
+      "committed_at": "2026-04-28T16:59:56Z",
+      "stream": "testing",
+      "version": "44.20260419.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/fc7c5b26803a433ea6eceef0fba161b6eae6dcc3"
+    },
+    {
+      "sha": "dd397a0bd2fb9dcfbb53e2e6bcb3d981b11374fa",
+      "subject": "Roll out stable 43.20260413.3.1",
+      "committed_at": "2026-04-28T16:59:56Z",
+      "stream": "stable",
+      "version": "43.20260413.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/dd397a0bd2fb9dcfbb53e2e6bcb3d981b11374fa"
+    },
+    {
+      "sha": "dd44596f50db7ee76311d3d084408f0ea6caf0a0",
+      "subject": "Roll out next 44.20260419.1.1",
+      "committed_at": "2026-04-22T13:13:05Z",
+      "stream": "next",
+      "version": "44.20260419.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/dd44596f50db7ee76311d3d084408f0ea6caf0a0"
+    },
+    {
+      "sha": "b15d911d8c3b4f608ef5e6e0ff560de4d35d95d8",
+      "subject": "Roll out next 44.20260414.1.1",
+      "committed_at": "2026-04-15T16:41:39Z",
+      "stream": "next",
+      "version": "44.20260414.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/b15d911d8c3b4f608ef5e6e0ff560de4d35d95d8"
+    },
+    {
+      "sha": "3d4208ebebbcddaad7f2aa597ab7c2f5923f82e0",
+      "subject": "Roll out testing 43.20260413.2.1",
+      "committed_at": "2026-04-15T16:41:39Z",
+      "stream": "testing",
+      "version": "43.20260413.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/3d4208ebebbcddaad7f2aa597ab7c2f5923f82e0"
+    },
+    {
+      "sha": "c1fe36babe648e7cd37fc73e6210f8e397775fa6",
+      "subject": "Roll out stable 43.20260331.3.1",
+      "committed_at": "2026-04-15T16:41:39Z",
+      "stream": "stable",
+      "version": "43.20260331.3.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/c1fe36babe648e7cd37fc73e6210f8e397775fa6"
+    },
+    {
+      "sha": "79a8771184450dc3c31b99d76a43fa99f4721c53",
+      "subject": "release-notes: process updates 2026-04-07",
+      "committed_at": "2026-04-07T20:53:40Z",
+      "stream": null,
+      "version": null,
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/79a8771184450dc3c31b99d76a43fa99f4721c53"
+    },
+    {
+      "sha": "964da5832e7a9b514f722c6f4ba592ba5610d3ba",
+      "subject": "Roll out next 44.20260405.1.1",
+      "committed_at": "2026-04-07T20:39:09Z",
+      "stream": "next",
+      "version": "44.20260405.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/964da5832e7a9b514f722c6f4ba592ba5610d3ba"
+    },
+    {
+      "sha": "917d982cb024abdd6409d29a14c553af562f220c",
+      "subject": "Roll out next 44.20260331.1.1",
+      "committed_at": "2026-04-01T15:18:54Z",
+      "stream": "next",
+      "version": "44.20260331.1.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/917d982cb024abdd6409d29a14c553af562f220c"
+    },
+    {
+      "sha": "2892e6b333d65a01281d5ed19227f69967531b6a",
+      "subject": "Roll out testing 43.20260331.2.1",
+      "committed_at": "2026-04-01T15:18:54Z",
+      "stream": "testing",
+      "version": "43.20260331.2.1",
+      "url": "https://github.com/coreos/fedora-coreos-streams/commit/2892e6b333d65a01281d5ed19227f69967531b6a"
+    }
+  ]
+}
