@@ -14,16 +14,85 @@ An end-to-end data analysis and retrieval-augmented generation (RAG) platform th
 
 ```text
 Fedora CoreOS Streams JSON ─┐
-GitHub Commits API ─────────┼─► Ingestion Pipeline (app/sources.py)            
-CoreOS Docs Guides ─────────┘          │
-                                       ▼
-                        Evidence Chunks + Gemini Embeddings
-                                       │
-                                       ▼
-                       PostgreSQL + pgvector (FTS + Vector RRF)
-                                       │
-                                       ▼
-                      NGINX ──► FastAPI API & Dashboard UI
-                                       │
-                                       ▼
-                       Gemini API (Strict JSON Citations)
+GitHub Commits API ─────────┼─► Ingestion Pipeline (app/sources.py)
+CoreOS Docs Guides ─────────┘               │
+                                            ▼
+                            Evidence Chunks + Gemini Embeddings
+                                            │
+                                            ▼
+                            PostgreSQL + pgvector (FTS + Vector RRF)
+                                            │
+                                            ▼
+                            NGINX ──► FastAPI API & Dashboard UI
+                                            │
+                                            ▼
+                            Gemini API (Strict JSON Citations)
+```
+
+## Project Structure
+
+```text
+Data-analysis-ai-platform/
+├── app/
+│   ├── sources.py        # Upstream CoreOS/GitHub ingestion, validation & evidence builder
+│   ├── analytics.py      # UTC daily rollout bucketing, staleness & KPI aggregation
+│   └── web/              # Interactive dashboard frontend (Milestone 3)
+├── data/
+│   └── snapshot.json     # Offline snapshot for zero-dependency local runs
+├── deploy/               # PostgreSQL/pgvector schema & NGINX config (Milestones 5–6)
+├── docs/                 # Architecture & operational runbook (Milestone 6)
+├── tests/                # Offline unit, contract & integration tests
+├── requirements.txt
+└── requirements-dev.txt
+```
+
+## Quick Start (Local Development)
+
+### 1. Set Up Environment
+
+```bash
+git clone https://github.com/<your-username>/Data-analysis-ai-platform.git
+cd Data-analysis-ai-platform
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-dev.txt
+```
+
+### 2. Run Unit Tests
+
+```bash
+python -m pytest -q
+```
+
+### 3. Refresh the Local CoreOS Snapshot
+
+```bash
+python - << 'EOF'
+import json, os, httpx
+from app.sources import SNAPSHOT, fetch_snapshot
+
+SNAPSHOT.parent.mkdir(parents=True, exist_ok=True)
+with httpx.Client(timeout=15) as client:
+    snap = fetch_snapshot(client, token=os.getenv("GITHUB_TOKEN"))
+SNAPSHOT.write_text(json.dumps(snap, indent=2))
+print(f"Saved {len(snap['heads'])} stream heads and {len(snap['commits'])} commits.")
+EOF
+```
+
+### 4. Environment Variables (Upcoming Live & Gemini Mode)
+
+| Variable | Purpose | Default |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | Google AI Studio API key for embeddings & Q&A (empty = evidence-only fallback) | — |
+| `GEMINI_CHAT_MODEL` | Gemini model used for structured answers | `gemini-3.5-flash-lite` |
+| `GITHUB_TOKEN` | Optional GitHub token to raise API rate limits | Optional |
+| `DATABASE_URL` | PostgreSQL + `pgvector` connection string (empty = offline snapshot mode) | — |
+
+## Build Roadmap
+
+- [x] Milestone 1: Repository setup, virtual environment, and dependency pinning
+- [x] Milestone 2: Fedora CoreOS & GitHub ingestion, deterministic evidence builder, time-series analytics, and offline unit tests
+- [ ] Milestone 3: FastAPI backend (`/api/v1/dashboard`, `/api/v1/ask`, `/health/*`, `/metrics`) and interactive dashboard UI
+- [ ] Milestone 4: Gemini API provider (`gemini-embedding-001` + `gemini-3.5-flash-lite`) with strict JSON Schema citation validation
+- [ ] Milestone 5: PostgreSQL + `pgvector` schema, read/write role separation, and hybrid FTS + vector RRF search
+- [ ] Milestone 6: Docker Compose, NGINX load balancing, deployment smoke tests, and operational docs
