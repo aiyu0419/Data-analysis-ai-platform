@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analysis AI Platform — Fedora CoreOS</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Fedora CoreOS Lifecycle Observatory</h1>
+      <p id="status-line" class="muted">Loading snapshot…</p>
+    </div>
+    <div class="range-controls" role="group" aria-label="Time window">
+      <button data-days="7">7d</button>
+      <button data-days="30" class="active">30d</button>
+      <button data-days="90">90d</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="heads-grid" class="kpi-grid" aria-label="Stream heads"></section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Daily Rollout Activity (UTC)</h2>
+        <div class="legend">
+          <span><i class="dot stable"></i>stable</span>
+          <span><i class="dot testing"></i>testing</span>
+          <span><i class="dot next"></i>next</span>
+        </div>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <h2>Ask Operational Questions</h2>
+        <span id="ask-mode" class="badge">ready</span>
+      </div>
+      <form id="ask-form" class="ask-form">
+        <input
+          id="question-input"
+          type="text"
+          placeholder="e.g., What is the latest stable build and how does Zincati handle updates?"
+          required
+          minlength="3"
+        />
+        <button type="submit">Ask</button>
+      </form>
+      <div id="ask-output" class="ask-output"></div>
+    </section>
+
+    <section class="card">
+      <h2>Recent Rollout Events</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Timestamp (UTC)</th>
+              <th>Stream</th>
+              <th>Version</th>
+              <th>Commit</th>
+            </tr>
+          </thead>
+          <tbody id="events-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/dashboard.js" defer></script>
+</body>
+</html>

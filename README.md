@@ -34,14 +34,20 @@ CoreOS Docs Guides ─────────┘               │
 ```text
 Data-analysis-ai-platform/
 ├── app/
+│   ├── main.py           # FastAPI server, security headers, Prometheus metrics & routes
 │   ├── sources.py        # Upstream CoreOS/GitHub ingestion, validation & evidence builder
 │   ├── analytics.py      # UTC daily rollout bucketing, staleness & KPI aggregation
-│   └── web/              # Interactive dashboard frontend (Milestone 3)
+│   └── web/
+│       ├── index.html    # Zero-CDN dashboard layout
+│       ├── styles.css    # Responsive dark theme styling
+│       └── dashboard.js  # SVG rollout chart, KPI cards, events table & Q&A client
 ├── data/
 │   └── snapshot.json     # Offline snapshot for zero-dependency local runs
 ├── deploy/               # PostgreSQL/pgvector schema & NGINX config (Milestones 5–6)
 ├── docs/                 # Architecture & operational runbook (Milestone 6)
-├── tests/                # Offline unit, contract & integration tests
+├── tests/
+│   ├── test_sources_analytics.py  # Parser, evidence & time-series unit tests
+│   └── test_api.py                # FastAPI route, header & metrics tests
 ├── requirements.txt
 └── requirements-dev.txt
 ```
@@ -78,8 +84,22 @@ SNAPSHOT.write_text(json.dumps(snap, indent=2))
 print(f"Saved {len(snap['heads'])} stream heads and {len(snap['commits'])} commits.")
 EOF
 ```
+### 4. Run the Dashboard & API Locally
+```bash
+uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+```
+Open `http://127.0.0.1:8000` in your browser. Available endpoints:
 
-### 4. Environment Variables (Upcoming Live & Gemini Mode)
+| Endpoint | Method | Description |
+| :--- | :--- | :--- |
+| `/` | `GET` | Interactive Fedora CoreOS dashboard UI |
+| `/api/v1/dashboard?days=30` | `GET` | Stream heads, UTC daily rollout series (`7`, `30`, or `90`), staleness & events |
+| `/api/v1/ask` | `POST` | Evidence-grounded Q&A (`{"question": "..."}`) with verified source citations |
+| `/health/live` | `GET` | Liveness probe |
+| `/health/ready` | `GET` | Readiness probe verifying snapshot availability |
+| `/metrics` | `GET` | Prometheus request count and latency histograms |
+
+### 5. Environment Variables (Upcoming Live & Gemini Mode)
 
 | Variable | Purpose | Default |
 | --- | --- | --- |
@@ -92,7 +112,7 @@ EOF
 
 - [x] Milestone 1: Repository setup, virtual environment, and dependency pinning
 - [x] Milestone 2: Fedora CoreOS & GitHub ingestion, deterministic evidence builder, time-series analytics, and offline unit tests
-- [ ] Milestone 3: FastAPI backend (`/api/v1/dashboard`, `/api/v1/ask`, `/health/*`, `/metrics`) and interactive dashboard UI
+- [x] Milestone 3: FastAPI backend (`/api/v1/dashboard`, `/api/v1/ask`, `/health/*`, `/metrics`) and interactive dashboard UI
 - [ ] Milestone 4: Gemini API provider (`gemini-embedding-001` + `gemini-3.5-flash-lite`) with strict JSON Schema citation validation
 - [ ] Milestone 5: PostgreSQL + `pgvector` schema, read/write role separation, and hybrid FTS + vector RRF search
 - [ ] Milestone 6: Docker Compose, NGINX load balancing, deployment smoke tests, and operational docs
